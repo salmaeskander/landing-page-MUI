@@ -7,7 +7,8 @@ import BrushIcon      from "@mui/icons-material/Brush";
 import CodeIcon       from "@mui/icons-material/Code";
 import TrendingUpIcon from "@mui/icons-material/TrendingUp";
 import CameraAltIcon  from "@mui/icons-material/CameraAlt";
-import { services }   from "../data/data";
+import { services } from "../data/data";
+
 
 const iconMap = {
   BrushIcon:      <BrushIcon fontSize="large" />,
@@ -21,7 +22,7 @@ export default function Services() {
     <Box sx={{ bgcolor: "background.paper", py: { xs: 10, md: 14 } }}>
       <Container maxWidth="lg">
 
-        {/* Header */}
+       
         <Stack
           direction={{ xs: "column", md: "row" }}
           justifyContent="space-between"
@@ -34,16 +35,9 @@ export default function Services() {
           >
             What we do
           </Typography>
-          <Typography
-            variant="body1"
-            color="text.secondary"
-            sx={{ maxWidth: 320, mt: { xs: 2, md: 0 } }}
-          >
-            A focused set of services, executed at the highest level.
-          </Typography>
+          
         </Stack>
 
-        {/* Grid */}
         <Grid container spacing={0}>
           {services.map((s, i) => (
             <Grid item xs={12} md={6} key={i}>

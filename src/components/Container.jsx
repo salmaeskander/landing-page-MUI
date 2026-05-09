@@ -6,7 +6,7 @@ export default function HeroSection() {
       sx={{
         minHeight: "100vh",
         backgroundImage:
-          "url('https://images.unsplash.com/photo-1498050108023-c5249f4df085')",
+          "url('src/assets/keagan-henman-pPxJTtxfV1A-unsplash.jpg')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         display: "flex",
@@ -16,16 +16,18 @@ export default function HeroSection() {
     >
       <Container maxWidth="lg">
         <Stack spacing={3}>
-          <Typography
-            variant="h2"
-            fontWeight="bold"
-            color="white"
-            sx={{ fontSize: { xs: "2.5rem", md: "5rem" } }}
-          >
-            my website
-            <br />
-            material ui
-          </Typography>
+        <Typography
+  variant="h2"
+  fontWeight="bold"
+  sx={{
+    fontSize: { xs: "2.5rem", md: "5rem" },
+    color: "white",       
+  }}
+>
+  my website
+  <br />
+  material ui
+</Typography>
 
           <Stack direction="row" spacing={2}>
             <Button variant="contained" size="large">

@@ -16,7 +16,7 @@ export default function Work() {
         mx: "auto",
       }}
     >
-      {/* Header */}
+      
       <Stack
         direction={{ xs: "column", md: "row" }}
         justifyContent="space-between"
@@ -34,7 +34,7 @@ export default function Work() {
         </Button>
       </Stack>
 
-      {/* Projects Grid */}
+    
       <Grid container spacing={2}>
         {works.map((w, i) => (
           <Grid item xs={12} sm={6} md={4} key={i}>
@@ -47,7 +47,7 @@ export default function Work() {
                 },
               }}
             >
-              {/* Thumbnail */}
+             
               <Box
                 sx={{
                   bgcolor: w.color,
@@ -69,7 +69,7 @@ export default function Work() {
                 </Typography>
               </Box>
 
-              {/* Info */}
+          
               <CardContent sx={{ px: 0, pt: 2, pb: "8px !important" }}>
                 <Stack direction="row" justifyContent="space-between" alignItems="center">
                   <Box>

@@ -20,7 +20,7 @@ export default function Testimonials() {
 
         <Grid container spacing={4}>
           {testimonials.map((t, i) => (
-            <Grid item xs={12} md={4} key={i}>
+          <Grid size={{ xs: 12, md: 4 }} key={i}>
               <Box
                 sx={{
                   p: 4,
@@ -33,7 +33,7 @@ export default function Testimonials() {
                   value={t.rating}
                   readOnly
                   size="small"
-                  icon={<StarIcon fontSize="inherit" />}
+                 
                   sx={{ mb: 3, color: "text.primary" }}
                 />
                 <Typography

@@ -6,8 +6,8 @@ import Container            from "./components/Container";
 import Details       from "./components/Details";
 import Work            from "./components/Work";
 import Select from "./components/Select";
-import CTA             from "./components/CTA";
-import Footer          from "./components/Footer";
+import Buttons    from "./components/Buttons";
+
 
 export default function App() {
   const [mode, setMode] = React.useState("light");
@@ -28,8 +28,8 @@ export default function App() {
       <Details />
       <Work />
       <Select />
-      <CTA />
-      <Footer />
+      <Buttons/>
+     
     </ThemeProvider>
   );
 }
